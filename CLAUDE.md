@@ -21,6 +21,7 @@ There are no tests and no linter. `npm run build` is the correctness check, so r
 - React 18 + Vite 5, plain JavaScript (JSX, no TypeScript).
 - react-router-dom 6 with `HashRouter` (routes look like `/#/quality`).
 - No UI or chart libraries. Components and charts are hand-written; all styling is in `src/styles.css`.
+- Font is Nunito, loaded from Google Fonts in `index.html`. Colours are a slate-neutral palette defined as tokens on `:root` in `styles.css`; change tokens there rather than hardcoding colours.
 - Versions are pinned exactly in `package.json`. Keep it that way.
 
 ## Layout
